@@ -1,0 +1,26 @@
+{
+    "mainOptions": [
+        "Has Same Day Scheduling",
+        "Opt In For POS Scheduling",
+        "Opt In For Refer A Neighbor",
+        "Is Beta Tester",
+        "Enable Neghbourly",
+        "Display Phone Toggles",
+        "Display Address Switch",
+        "Map OnOff Switch",
+        "Opt In For Out Of Area Notification",
+        "Include in ETL",
+        "Call Tracking Tabs",
+        "Show Fees",
+        "Click to Call",
+        "Google Reserve Integration",
+        "Opt In For Service Titan Marketing Pro"
+    ],
+    "subOptions": [
+        "Opt In For Text A Neighbor",
+        "Online Scheduling AvailToggle",
+        "Pronexis OnOff",
+        "Broadly OnOff"
+    ],
+    "toastermessage" : "Operation Successful"
+}

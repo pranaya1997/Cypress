@@ -1,0 +1,9 @@
+{
+    "bussinessHoursType":["regularHours","afterHours"],
+    "Position":["Owner","Manager","Dispatcher","Technician"],
+    "EmailId":"Test@zapcg.com",
+    "PhoneNumber":"0000000000",
+    "EditedName" : "Contact Name Test Edited",
+    "EditedPhone" : "1111111111",
+    "EditedEmail" : "contactemailedited@nbly.com"
+}

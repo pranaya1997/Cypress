@@ -1,0 +1,29 @@
+{
+    "concept":"Aire Serv",
+    "entity":"A Team Heating & Cooling LLC",
+    
+    "applicationType":"RMS",
+    "relationshipType":"Combine Ad Fee Minimums",
+    "licenseNo1":"ASV20138",
+    "licenseNo2":"ASV20394",
+
+    "errorMsg":"Selected Franchise(s) already in a relationship with same relationship types",
+
+    "franchiseEntityElements": [ 
+        "Entity Franchises",
+        "Franchise Entity Relationship",
+        "Application Type",
+        "Effective Date",
+        "Expiration Date",
+        "Relationship Type"
+        ],
+
+    "EntityFranchiseTableHeaders":[
+        "Selected",
+        "License Number",
+        "Franchisee",
+        "Status",
+        "Contract Start Date",
+        "Contract End Date"
+    ]
+}

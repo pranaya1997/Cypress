@@ -1,0 +1,25 @@
+{
+    "batchId":"248010",
+    "reportId":"2354260",
+    "selectionModeDefaultValue":"Multiple Report",
+    "totalSales":300,
+    "totalFee":382.70,
+
+    "contractConcept": "Aire Serv",
+    "contractFranchisor": "Aire Serv",
+    "franchises": [
+      {
+        "franchiseeId": "Roberson, Harry: Franchisee, West Columbia, SC - 14327 - 14327",
+        "royaltyContractId": "2977",
+        "WIBStart":"0","WIBEnd":"999","WIBStart1":"0","WIBEnd1":"900","scaleBegins":"0","scaleEnds":"99999999",
+        "royaltyScaleBasedOn": "Current Reporting Period Gross Sales Amount",
+        "frequency": "Weekly",
+        "ratePlanItemType": "Period Scale",
+        "resRoyaltyFeeRate":".08","comRoyaltyFeeRate":".08","resAdFeeRate":".01","comAdFeeRate":".01","techFeeRate":"0.01","tafsFeeRate":"0.035",
+        "feeType1":"Ad / MAP Fee","minFeeFrequency1":"Weekly","minScaleBasedOn1":"Royalty Fee Amount","minWIBStart1":"0","minWIBEnd1":"999","minFee1":57.7,"grossSalesAmt1":"0",
+        "feeType2":"Royalty / License Fee","minFeeFrequency2":"Weekly","minScaleBasedOn2":"Royalty Fee Amount","minWIBStart2":"0","minWIBEnd2":"999","minFee2":325,"grossSalesAmt2":"0",
+        "feeType3":"Technology Fee","minFeeFrequency3":"Monthly","minScaleBasedOn3":"Royalty Fee Amount","minWIBStart3":"0","minWIBEnd3":"999","minFee3":300,"grossSalesAmt3":"0"
+
+      }
+    ]
+}

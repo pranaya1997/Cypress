@@ -1,0 +1,45 @@
+{
+    "concept":"Rainbow International", 
+    "franchisor":"Rainbow International", 
+    "franchise":"Corley, George; Castrogivanni, Carl: Franchisee, Ronkonkoma, NY - RBW20028 - RBW20028",     
+    "franchiseOld":"Afshar, Andre: Franchisee, Lake Forest, CA, - RBW20485 - RBW20485",           
+    "franchiseCode":"RBW20028",
+    
+    "royaltyContractId":"5550",
+    
+    "planType":"Standard FDD",
+    
+    "eqRow":0,
+    "ratePlanItemType":"Period Scale",
+    "WIBStart":"1",
+    "WIBEnd":"999",
+    "scaleBegins":"100",
+    "scaleEnds":"9999999",
+                            
+    "feeType":"Ad / MAP Fee",
+    "minFeeFrequency":"Weekly",
+    "minScaleBasedOn":"Royalty Fee Amount",
+    "minWIBStart":"0",
+    "minWIBEnd":"0",
+    "minFee":"10",
+    "grossSalesAmt":"9999",
+                            
+    "serviceCategory":"WDG Sales",
+    "serviceCatType":"Standard Service Category ",
+    "resRoyaltyFeeRate":".05",
+    "comRoyaltyFeeRate":".05",
+    "resAdFeeRate":".03",
+    "comAdFeeRate":".025",
+    "techFeeRate":"0",
+                         
+    "peariodEndYear":2023,
+    "grossRes":2100,
+    "grossCom":2400,
+    "statusErrorMsg":"Error in Fee Calculation",
+    "status1": "Fee Calculation Complete",
+    "status2": "Posted",
+    "status3": "Voided Batch",
+    "rowCount": 2
+
+ 
+}

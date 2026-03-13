@@ -1,0 +1,22 @@
+{
+    "concept":"Aire Serv",
+    "entity":"A Team Heating & Cooling LLC",
+
+    "applicationType":"RMS",
+    "relationshipType":"Combine Ad Fee Minimums",
+    "licenseNo1":"ASV20138",
+    "licenseNo2":"ASV20183",
+
+    "entityErrorMsg": [
+        "Relationship should have one primary franchise",
+        "Selected Franchise(s) already in a relationship with same relationship types",
+        "Please select valid effective Date",
+        "Please select valid expiration Date",
+        "Effective Date should not be greater than expiration Date",
+        "Expiration Date should be greater than Effective Date",
+        "Relationship Details should have at least two franchises",
+        "The JSON value could not be converted to System.Int32.",
+        "Please select Application Type",
+        "Expiration Date should not be past date"
+        ]
+}

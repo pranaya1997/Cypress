@@ -1,0 +1,9 @@
+{
+  "roles": {
+    "ConceptManager": "conceptmanager.testuser@nbly.com",
+    "FranchiseConsultant": "franchiseconsultant.testuser@nbly.com",
+    "Franchisee": "franchiseroleuser@nbly.com"
+  },
+  "defaultPassword": "ycd0xjy9PNR7ndy!eyt",
+  "baseUrl": "https://portal-test.dwyergroup.com/Account/Login?ReturnUrl=%2f"
+}

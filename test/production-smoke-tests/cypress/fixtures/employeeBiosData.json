@@ -1,0 +1,23 @@
+{
+    "FirstName":"Test",
+    "LastName" :"Test",
+    "displayName": "TestName",
+    "Title": "Test",
+    "Gender": "Male",
+    "MaritalStatus":"Married",
+    "Children":"2",
+    "City":"Waco",
+    "State":"Texas",
+    "YearHired1":"2020",
+    "YearHired2":"2021",
+    "ExperienceatHireDate":"2",
+    "LanuguageKnown":["English","Spanish","French"],
+    "institutionTypes": ["High School","Associates Degree","College Degree"],
+    "institutionName":["Waco High School","Waco Associate Degree","Waco College Degree"],
+    "POSEmployee":["Alfonso Strong-T","Clark, Jason P-E","David Thomas-T"],
+    "SelPOSEmployee":["-E","Adam Moore-T","Alec Rodriguez -E"],
+    "employeeBioImage": "Nbly.jpg",
+    "employeeBioInputFields": ["First Name","Last Name","Display Name","Title","Children","City","State","Year Hired","Experience at hire date"],
+    "WebLocations":["Mr. Handyman of Central Macomb(Active)Default"],
+    "WebLocations2":["Mr. Handyman of Metro East"]
+}

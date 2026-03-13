@@ -1,0 +1,42 @@
+{
+    "concept":"Mr Rooter",
+    "franchisor":"Mr Rooter",
+    "year":"2015",
+    "rollIn":"Small Roll-in",
+
+    "errorMessage":"Error in Fee Calculation",
+
+    "franchise":"00201105239 - Edwards, Olga K.; Enea, Richard: Franchisee, Fairfield, CA - 00201105239","royaltyContractId":"3427","planType":"Standard FDD",
+    
+    "eqRow":"-1",
+    "ratePlanItemType":"Period Scale","WIBStart":"0","WIBEnd":"999","WIBStart1":"0","WIBEnd1":"500","scaleBegins":"0","scaleEnds":"50000","WIBStart2":"501","WIBEnd2":"999","scaleBegins2":"50001","scaleEnds2":"999999999",
+    "grossYearlyRollIn1":300,"grossMonthlyRollIn1":400,"grossWeeklyRollIn1":500,
+    "grossYearlyRollIn2":300,"grossMonthlyRollIn2":400,"grossWeeklyRollIn2":500,
+    "frequency":"Weekly","royaltyScaleBasedOn": "Current Reporting Period Gross Sales Amount",
+    
+    "serviceCategory":"MRR - Water Treatment","serviceCategoryType":"Standard Service Category ","resRoyaltyFeeRate":".05","comRoyaltyFeeRate":".055","resAdFeeRate":".07","comAdFeeRate":".03","techFeeRate":"0.02","tafsFeeRate":"0.04","resRoyaltyFeeRate2":".06","comRoyaltyFeeRate2":".065","resAdFeeRate2":".075","comAdFeeRate2":".035","techFeeRate2":"0.025","tafsFeeRate2":"0.045",
+    
+    "feeType1":"Ad / MAP Fee","minFeeFrequency1":"Weekly","minScaleBasedOn1":"Royalty Fee Amount","minWIBStart1":"0","minWIBEnd1":"999","minFee1":150,"grossSalesAmt1":"0","monthsArray1":["December","January","February","March","April","May"],
+    "feeType2":"Ad / MAP Fee","minFeeFrequency2":"Weekly","minScaleBasedOn2":"Royalty Fee Amount","minWIBStart2":"0","minWIBEnd2":"999","minFee2":175,"grossSalesAmt2":"0","monthsArray2":["June","July","August","September","October","November"],
+    "feeType3":"Royalty / License Fee","minFeeFrequency3":"Weekly","minScaleBasedOn3":"Royalty Fee Amount","minWIBStart3":"0","minWIBEnd3":"999","minFee3":125,"grossSalesAmt3":"0","monthsArray3":["December","January","February","March","April","May"],
+    "feeType4":"Royalty / License Fee","minFeeFrequency4":"Weekly","minScaleBasedOn4":"Royalty Fee Amount","minWIBStart4":"0","minWIBEnd4":"999","minFee4":100,"grossSalesAmt4":"0","monthsArray4":["June","July","August","September","October","November"],
+
+    "feeType5":"Technology Fee","minFeeFrequency5":"Weekly","minScaleBasedOn5":"Royalty Fee Amount","minWIBStart5":"0","minWIBEnd5":"999","minFee5":200,"grossSalesAmt5":"0","monthsArray5":["December","January","February","March","April","May"],
+    "feeType6":"Technology Fee","minFeeFrequency6":"Weekly","minScaleBasedOn6":"Royalty Fee Amount","minWIBStart6":"0","minWIBEnd6":"999","minFee6":225,"grossSalesAmt6":"0","monthsArray6":["June","July","August","September","October","November"],
+    
+    "legacyWIBStart":"0","legacyWIBEnd":"999","legacyMinRoyaltyFee":"100","legacyMinAdFee":"150","legacyMinFeeFreq":"Twice Monthly on 15th and last day of month","legacyMinScaleBasedOn":"Royalty Fee Amount",
+
+    "monthList":  [
+                    "January","February","March","April","May","June","July","August","September","October","November","December"
+                    ],
+    "franchiseCode":"00201105239","periodEndYear":"2025","grossRes":1000,"grossCom":1100,
+    "franchisorBatch": "Mr. Rooter",
+    "franchiseBatch": "Edwards, Olga K.; Enea, Richard: Franchisee, Fairfield, CA - 00201105239 - 00201105239",
+    "searchStatusDesc": "Fee Calculation Complete",
+    "filterColumnName": "Status Desc",
+    "filterOperator": "Is equal to",
+    "contractConcept": "Mr. Rooter",
+    "contractFranchisor": "Mr Rooter",
+    "contractFranchiseId":"Edwards, Olga K.; Enea, Richard: Franchisee, Fairfield, CA - 00201105239 - 00201105239"
+
+}

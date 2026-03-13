@@ -1,0 +1,11 @@
+{
+    "franchisor":"Window Genie",
+    "templateOption":"Sales Template",
+    "templateFile":"windowGenieSales.xlsx",
+
+    "tabTitle": "Royalty System Batch Management",
+
+    "processWindowElements": ["Process Manual Sales Reports","No data available for processing","Ready for Fee Calculation","View Report Batch"],
+  
+    "uploadSuccessfullMsg": "Report uploaded sucessfully"
+}

@@ -1,0 +1,45 @@
+{
+    "PageTitle": "Admin Section",
+    "AdminSectionTabsName": [
+        "Admin Controls",
+        "Broadly Config",
+        "Vendor Config"
+    ],
+    "BroadlyConfigTabsName": [
+        "Concept Id",
+        "minJobAmountCheck",
+        "jobCompleteCheck",
+        "projectAssociatedJobsCheck",
+        "invoiceNotPendingCheck",
+        "invoiceCompleteCheck",
+        "customerTypeValidityCheck",
+        "onlyTopAssignmentSplitCheck",
+        "donotMailCheck",
+        "donotServiceCheck",
+        "masterJobCheck",
+        "syncSourceTypeIdCheck",
+        "oneTimeCleanCheck",
+        "delayDayCheck",
+        "syncProjectCheck",
+        "invoicePaidCheck",
+        "posTypeCheck",
+        "employeeTypeCheck"
+    ],
+    "VendorConfigTabsName": [
+        "VendorId",
+        "Name",
+        "Description",
+        "apiKey",
+        "Enabled",
+        "enableCESCommunications",
+        "displayName",
+        "isC4Vendor",
+        "tagName",
+        "sendEmailsThroughEloqua",
+        "sendTextsThroughEloqua",
+        "isOpusBrand"
+    ],
+    "Description" : "Description Test",
+    "DisplayName" : "Display Name Test",
+    "TagName" : "Tag Name Test"
+}

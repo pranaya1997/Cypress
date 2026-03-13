@@ -1,0 +1,26 @@
+{
+    "concept":"Aire Serv", 
+    "franchisor":"Aire Serv", 
+    "franchise":"Lambert Jr, Arvil Lee: Franchisee, Florence, AL - ASV20348 - ASV20348",
+    
+    "fddValue":1,
+    "fdd":"2024 Special FDD",
+    "ratePlan":"1042 - Special",
+    "contractSource":"Renewal",
+    "contractSigned":"3/2/2020",
+    "contractBegin":"4/1/2020",
+    "contractSource":"Sale",
+    "contractEndDate":"9/30/2020",
+    "royaltyBegin":"4/2/2020",
+    "royaltyEnd":"10/31/2020",
+    "annual":10000,
+    "monthly":800,
+    "weekly":200,
+    "ownedTerritory":348476,
+    "totalPopulation":348476,
+    "contractTerritorType":"THV",
+    "thvThh":500,
+    "totalTargetedValue":1000,
+    "description":"sample test automation description",
+    "posTenantId":402577937
+}

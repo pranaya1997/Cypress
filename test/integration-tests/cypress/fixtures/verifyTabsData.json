@@ -1,0 +1,16 @@
+{
+    "pageTitle":"CES Franchise Profiles",
+    "subTitle":"Select the franchise from the list below to edit that specific franchise.",
+    "linkText":"A new franchise profile need to be created when it is created in any external POS system",
+    "licenseCode": ["MLY","MHM","ASV","FSP","MDG","GUY","MRA","MRE","MRR","RBW","RBG","HMC","PLG","PTP","WDG","RPM","MOJ","NBR","BNB","CMS","DDO","LOC"],
+    "filterNames": ["Shahid","Soto","Maria"],
+    "accountCodes": ["MLY12422A"],
+    "blackOutAccountCode" : ["DVWTX007"],
+    "webLocation" : "Dryer Vent Wizard of Central Texas  (Active) Default",
+    "EndDate" : "2022-09-29",
+    "msg" : "No blackout dates found!",
+    "EmployeeBioAccountCodes": ["MHM26456"],
+    "franchiseWeblocations":["Mr. Handyman of Central Macomb  (Active) Default"],
+    "TabName":["Employee Bios","Contacts"],
+    "PhotoGalleryDisplayMsg":"The page will be displayed on the website only if at-least 6 images are available."
+}

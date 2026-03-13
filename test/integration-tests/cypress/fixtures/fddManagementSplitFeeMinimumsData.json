@@ -1,0 +1,27 @@
+{
+    "concept":"Aire Serv",
+    "franchisor":"Aire Serv",
+    "year":"2018",
+
+    "ratePlan":"Id:48 - 10/23/2018",
+
+    "feeType":"Ad / MAP Fee",
+    "minFeeFrequency":"Weekly",
+    "minScaleBasedOn":"Royalty Fee Amount",
+    "wibStart":0,
+    "wibEnd":1,
+    "minRoyaltyFee":10,
+    "feeRate":0.025,
+    "grossSales":10,
+    "monthsArray":["August","September"],
+    
+    "rollInRange":"Medium Roll-in",
+    "rollMinFeeType":"Ad / MAP Fee",
+    "rollMinFeeFreq":"Weekly",
+    "rollMinFeeBasedOn":"Royalty Fee Amount",
+    "rollWIBStart":0,
+    "rollWIBEnd":1,
+    "rollMinRoyaltyFee":10,
+    "rollFeeRate":0.005,
+    "rollGrossSales":10
+}

@@ -1,0 +1,17 @@
+{
+    "editFirstNameValue": "Max", 
+    "editLastNameValue": "Arno",
+    "editLocationNameValue": "Mr. Handyman of Central Macomb(Active)Default",
+    "editDBAShortNameValue": "Central Macomb",
+    "editWebsiteUrlValue": "https://www.mrhandyman.com/central-macomb/",
+    "editMarketingIdValue": "MHM26456",
+    "editMainPhoneValue": "9862001625",
+    "editMainEmailValue": "maxarno@mrhandyman.com",
+    "editCountryValue": ["Canada", "United States"],
+    "editAddress1Value": "46287 Duke Court.",
+    "editAddress2Value": "230 Oxmoor Circle.",
+    "editCityValue": "Birmingham",
+    "editStateValue": ["Alberta", "British Columbia", "Manitoba", "New Brunswick", "Newfoundland and Labrador"],
+    "editPostalCodeValue": "48315",
+    "editInvalidEmailValue": "maxarno@.com"
+}

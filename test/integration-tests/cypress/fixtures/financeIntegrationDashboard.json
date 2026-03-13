@@ -1,0 +1,8 @@
+{
+    "pageTitle": "Finance Integration Dashboard",
+    "dateFrom": "7/19/2023",
+    "search": "items per page",
+    "resultsGridColumnNames" : ["","Finance Invoice Id","Processed Date Time","Error Description","InvoiceDate","Invoice Type","Invoice Number","Invoice Source","Invoice Source Id","Customer Id","Override Tax Date","Company","Sales Order Number"],
+    "username": "preethi.sajja@nbly.com"
+    
+}

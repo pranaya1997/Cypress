@@ -1,0 +1,12 @@
+{
+  "ignoreTestFiles": "*.js",
+  "testFiles": "**/*.{feature,features}",
+  "env": {
+    "CES_PORTAL_URL": "#{CES_PORTAL_URL_VALUE}#",
+    "USER_ID": "#{USER_ID_VALUE}#",
+    "PASSWORD": "#{PASSWORD_VALUE}#"
+  },
+  "defaultCommandTimeout": 15000,
+  "pageLoadTimeout": 20000,
+  "video": false
+}

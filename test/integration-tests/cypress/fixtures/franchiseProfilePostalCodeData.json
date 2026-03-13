@@ -1,0 +1,25 @@
+{
+    "EmployeeBioAccountCodes": ["MHM26456"],
+    "editFirstNameValue": "Max", 
+    "editLastNameValue": "Arno",
+    "editLocationNameValue": "Mr. Handyman of Central Macomb",
+    "editDBAShortNameValue": "Central Macomb",
+    "editWebsiteUrlValue": "https://www.mrhandyman.com/central-macomb/",
+    "editMarketingIdValue": "MHM26456",
+    "editMainPhoneValue": "9862001625",
+    "editMainEmailValue": "maxarno@mrhandyman.com",
+    "editCountryValue": ["Canada", "United States"],
+    "editAddress1Value": "46287 Duke Court.",
+    "editAddress2Value": "230 Oxmoor Circle.",
+    "editCityValue": "Birmingham",
+    "editStateValue": ["Alberta", "British Columbia", "Manitoba", "New Brunswick", "Newfoundland and Labrador"],
+    "editUSStateValue": ["Alabama","Alaska","American Samoa","Arizona","Baker Island","California","Colorado","Connecticut","Delaware","District of Columbia","Florida"],
+    "editPostalCodeValue": "48315",
+    "editCanadaValildPostalCodeValue": "A5J 7J9",
+    "editCanadaInValildPostalCodeValue": "U5J 7Y",
+    "editInValidPostalCodeValue": "48815A",
+    "editInvalidEmailValue": "maxarno@.com",
+    "SucessfullMsg":"Operation Successful",
+    "ErrorMsg":"Please match the requested format"
+    
+    }

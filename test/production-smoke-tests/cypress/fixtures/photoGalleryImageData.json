@@ -1,0 +1,9 @@
+{
+    "image": "Nbly Logo.jpg",
+    "shortCaptionValue": "Short Test" ,
+    "longCaptionValue": "Long Test" ,
+    "altTextValue": "Alt Test " ,
+    "editShortCaptionValue": "Short Test Edit" ,
+    "editLongCaptionValue": "Long Test Edit" ,
+    "editAltTextValue": "Alt Test Edit"
+}

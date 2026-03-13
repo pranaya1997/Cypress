@@ -1,0 +1,15 @@
+{
+    "image1": "PhotoJPEG.jpeg",
+    "image2": "PhotoJPG.jpg",
+    "image3": "webpimage.webp" ,
+    "image4": "PhotoLessSize.png" ,
+    "shortCaptionValue": "Short Test" ,
+    "shortCaptionValueWithSpecialChars": "Short Test ?@#$%^&*" ,
+    "longCaptionValue": "Long Test" ,
+    "altTextValue": "Alt Test " ,
+    "editShortCaptionValue": "Short Test Edit" ,
+    "editLongCaptionValue": "Long Test Edit" ,
+    "editAltTextValue": "Alt Test Edit" ,
+    "imageUploadAlertMessage": "Image dimensions should be greater than 243 x 243. Please upload a new image.",
+    "specialCharacters": "?<>!@#$%^&*"
+}

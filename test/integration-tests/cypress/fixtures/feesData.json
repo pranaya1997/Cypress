@@ -1,0 +1,4 @@
+{
+    "FeeType": ["Trip Fee", "Diagnostic Fee", "Trip Fee (After Hours)", "Diagnostic Fee (After Hours)"],
+    "PostalCode": ["48044", "48038", "48042", "48315"]
+}

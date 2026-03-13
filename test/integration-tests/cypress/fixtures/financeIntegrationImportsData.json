@@ -1,0 +1,30 @@
+{
+    "financeInvoiceSourceType" : "NSS",
+    "templateFile" : [
+                        "NSS_IncorrectAmounts.xlsx",
+                        "NSS-ExistingInvoices.xlsx",
+                        "NSS-InvalidCustomerID.xlsx",
+                        "NSS- Existing Invoice number.xlsx",
+                        "NSS- Negative values in amount column.xlsx",
+                        "NSS- Invalid data in NumberORamount Columns.xlsx",
+                        "NSS- Invalid Date.xlsx",
+                        "NSS-Incorrect Column Names.xlsx"
+                    ],
+    "errorMessageHeader1" : "Row Number",
+    "errorMessageHeader2" : "Column Name",
+    "errorMessageHeader3" : "Error Message",
+    "ErrorMessageRNoValue": [3,2,2,2,2,4,2,1],
+    "ErrorMessageColumnNameValue" : ["ExtAmount","InvoiceNumber","CustomerId","InvoiceNumber","Quantity","ExtAmount","OverRideTaxDate","Header"],
+    "ErrorMessageValue" : ["PredicateValidator : ExtAmount (4) should equal Quantity (2) * UnitPrice (3).",
+                            "'Invoice number' (cll0823asv20339psrtt12) already exists.",
+                            "Customer Id (ASV001) is not valid",
+                            "'Invoice number' (callasv20033ps11) already exists.",
+                            "GreaterThanOrEqualValidator : Quantity (-2) must be greater than or equal to 0.",
+                            "Value '&.00' cannot be converted",
+                            "Value '12-13-2023' cannot be converted",
+                            "Actual column: alaraCompanyCode is different from expected column: AvalaraCompanyCode at column position: 12"
+                          ],
+    "ValidTemplateFile" : "NSS - Valid.xlsx",
+    "stagingTAbleColumnNames" : ["Invoice Number","Staging Id","Upload ID","Description","Customer ID","Item Number","Quantity","Unit Price","Amount","Active"]
+                           
+}

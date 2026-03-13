@@ -1,0 +1,15 @@
+{
+    "tabName" : ["Web Location Info","Licenses","Custom Properties","Cities","Manufacturer","Call Tracking","Social Media","Regions","DMA/Market"],
+    "OwnersFirstName" : "First Name test",
+    "OwnersLastName" : "Last Name test",
+    "WebsiteURL" : "https://www.neighborly.com/",
+    "MainEmail" : "testmailemail@nbly.com",
+    "NotificationTitle" : "Operation Successful",
+    "StateLicenseNumber" : "S999888801",
+    "CustomProperty" : "Custom Property Test",
+    "GBMURL" : "https://www.neighborly.com/",
+    "SocialMediaType" : ["Facebook","Twitter","LinkedIn","Instagram","ExtraSocialMedia","Neighborly","Yelp","RPM Appfolio Url","Pinterest","Youtube"],
+    "SocialMediaURL" : "https://www.neighborly.com/",
+    "PostalCode" : "76712",
+    "Region" : ["North","South","West","Northeast","East Central","Southeast"]
+}

@@ -1,0 +1,9 @@
+{
+    "ContactAssignmentName":"Contact Assignment Name test",
+    "EmailSubject":"Email Subject Test",
+    "EmailBody":"CES stands for Customer Engagement System and its goal is to provide tools for the franchisee to enhance and gain insights into their business",
+    "UpdatedContactAssignmentName":"Updated Contact Assignment Name",
+    "UpdatedEmailSubject":"Updated Email Subject",
+    "UpdatedEmailBody":"The CES currently offers reporting around Franchisee Email Metrics An email has been sent to this account. Please click the confirmation link within it to proceed., and there are plans to expand this to include additional operational and royalty reports in the future",
+    "ContactAssignmentBrands":["RPM","MLY","MHM","ASV","FSP","MRE","MRA"]
+}

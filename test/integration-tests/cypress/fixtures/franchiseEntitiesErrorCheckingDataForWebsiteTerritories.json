@@ -1,0 +1,21 @@
+{
+    "concept1":"Aire Serv",
+    "entity1":"A Team Heating & Cooling LLC",
+
+    "applicationType1":"Website Territories",
+    "relationshipType1":"Website Territories",
+    "licenseNo1":"ASV20138",
+    "licenseNo2":"ASV20183",
+
+    "entityErrorMsg": [
+        "Relationship should have one primary franchise",
+        "Selected Franchise(s) already in a relationship with same relationship types",
+        "Please select valid effective Date",
+        "Please select valid expiration Date",
+        "Expiration Date should be greater than Effective Date",
+        "Expiration Date should not be past date",
+        "Relationship Details should have at least two franchises",
+        "The JSON value could not be converted to System.Int32.",
+        "Please select Application Type"
+        ]
+}

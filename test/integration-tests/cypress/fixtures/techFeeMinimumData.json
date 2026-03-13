@@ -1,0 +1,42 @@
+{
+    "concept":"Molly Maid",
+    "franchisor":"Molly Maid",
+    "franchise":"Horn, Dustin; Horn, Joslyn: Franchisee, Woodway, TX - MLY12506 - MLY12506",
+    
+    "franchiseCode":"MLY12506",
+    "royaltyContractId":8122,
+    
+    "periodEndYear":2025,
+    "grossRes":5000,
+    "grossCom":5000,
+
+    "errorMessage":"Error in Fee Calculation",
+    
+    "planType":"Standard FDD",
+                
+    "ratePlanItemType":"Annual Scale",
+    "WIBStart":"0",
+    "WIBEnd":"999",
+    "scaleBegins":"0",
+    "scaleEnds":"999999999",
+                
+    "serviceCatType":"Standard Service Category ",
+    "resRoyaltyFeeRate":".065",
+    "comRoyaltyFeeRate":".065",
+    "resAdFeeRate":"0",
+    "comAdFeeRate":"0",
+    "techFeeRate":"0",
+                
+    "feeType1":"Technology Fee",
+    "minFeeFrequency1":"Weekly",
+    "minScaleBasedOn1":"Royalty Fee Amount",
+    "minWIBStart1":"0",
+    "minWIBEnd1":"999",
+    "minFee1":"42",
+    "searchStatusDesc":"Fee Calculation Complete",
+    "filterColumnName": "Status Desc",
+    "filterOperator": "Is equal to",
+    "contractConcept": "Molly Maid",
+    "contractFranchisor": "Molly Maid",
+    "contractFranchiseId":"Horn, Dustin; Horn, Joslyn: Franchisee, Woodway, TX - MLY12506 - MLY12506"
+}

@@ -1,0 +1,14 @@
+{
+    "image": "Nbly.jpg",
+    "teamPhotoName": "Team Photo Name",
+    "editedTeamPhotoName": "Team Photo Name Edited",
+    "teamPhotoDescription": "Team Photo Description",
+    "editedTeamPhotoDescription": "Team Photo Description Edited",
+    "staffPhotoName": "Staff Photo Name",
+    "editedStaffPhotoName": "Staff Photo Name Edited",
+    "staffPhotoDescription": "Staff Photo Description",
+    "editedStaffPhotoDescription": "Staff Photo Description Edited",
+    "staffPhotoTitle": "Staff Photo Title",
+    "editedStaffPhotoTitle": "Staff Photo Title Edited",
+    "PhotoType":["Team","Staff","Owner","Service Professional"]
+}

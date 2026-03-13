@@ -1,0 +1,29 @@
+{
+    "months": [
+      "January",
+      "February",
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December"
+    ],
+    "year":"2022",
+    "concept":"Window Genie",
+    "franchisor":"Window Genie",
+    "billingType":
+    [
+        "All Except Late Fees",
+        "Monthly",
+        "Adhoc",
+        "Annually",
+        "Late Fees"
+    ]
+  }
+  
+  

@@ -1,0 +1,22 @@
+{
+    "concept" : "Dryer Vent Wizard",
+    "franchisor" : "Dryer Vent Wizard Canada",
+    "system":"Royalty Management System",
+    "scale":"Normal",
+    "summary":"All Invoices",
+    "contract":"Active",
+    "contractSrc":"Sale",
+    "fddYear":"2022",
+    "location": "Alaska",
+    "scaleBased":"Previous Year Gross Sales Amount",
+    "period":"Annual",
+    "ContractEndDateFrom":"01/01/2022",
+    "ContractEndDateTo":"01/01/2023",
+    "RoyaltyEndDateFrom":"01/01/2022",
+    "RoyaltyEndDateTo":"01/01/2023",
+    "UpdateContractEndDateFrom":"01/01/2021",
+    "UpdateContractEndDateTo":"01/01/2022",
+    "UpdateRoyaltyEndDateFrom":"01/01/2021",
+    "UpdateRoyaltyEndDateTo":"01/01/2022"
+    
+}

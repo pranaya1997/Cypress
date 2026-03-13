@@ -1,0 +1,33 @@
+{
+    "mainOptionsForMLY": [
+        "Has Same Day Scheduling",
+        "Online Scheduling for Estimates",
+        "Same Day Availability One time Clean",
+        "Same Day Availability Estimate Availability",
+        "Opt In For Refer A Neighbor",
+        "Online Scheduling for One Time Cleans",
+        "Is Beta Tester",
+        "Opt In For Regular Service Price Range",
+        "Enable Neghbourly",
+        "Display Phone Toggles",
+        "Display Address Switch",
+        "Map OnOff Switch",
+        "Opt In For Out Of Area Notification",
+        "Include in ETL",
+        "Call Tracking Tabs",
+        "Show Fees",
+        "Click to Call",
+        "Molly One Time Cleans Disable Estimate Pricing",
+        "Google Reserve Integration",
+        "Opt In For Lead Flow Automation",
+        "Opt In For Broadly CRM Sync",
+        "Opt In For Marchex Missed Call Integration"
+    ],
+    "subOptionsForMLY": [
+        "Opt In For Text A Neighbor",
+        "Online Scheduling AvailToggle",
+        "Pronexis OnOff",
+        "Broadly OnOff"
+    ],
+    "toastermessage" : "Operation Successful"
+}

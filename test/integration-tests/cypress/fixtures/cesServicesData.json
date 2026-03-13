@@ -1,0 +1,10 @@
+{
+    "pageName": "CES Services",
+    "tabNames": ["ProTypes","Services","Categories","Brand Assignments"],
+    "updatedProTypeName": "Protype Name Test",
+    "updatedCatagoryName": "Catagory Name Test",
+    "updatedServiceName": "Service Name Test",
+    "tabNamesInPopupWindowforBA": ["Assignments","Search Terms"],
+    "webCatagoryName":"Cleaning Services",
+    "updatedSearchTermName": "Search Term Name Test"
+}

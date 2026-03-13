@@ -1,0 +1,19 @@
+{
+    "pageTitle": "Franchise Postal Codes",
+
+    "concept": "Molly Maid",
+
+    "conceptCode": "MLY",
+
+    "postalCode": "76707",
+
+    "invalidPostalCode": "76%$7",
+
+    "headersName": ["License Number","DBA","Franchisee","Franchise Id","Territory"],
+
+    "tableHeadersName": ["Concept Code","Franchise","Id","Postal Code","City","State","County","Ownership Type"],
+
+    "addressArray":["105 Decker court, Irving, TX 75082","105 Decker court, Irving, TX 75082","76707","75062"],
+
+    "conflictAlertMsg": "A full address is needed to verify coverage."
+}

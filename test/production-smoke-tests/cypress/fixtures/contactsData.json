@@ -1,0 +1,9 @@
+{
+    "bussinessHoursType":["regularHours","afterHours"],
+    "Name" : "Contact Name Test",
+    "Phone" : "9921339569",
+    "Email" : "contactemail@nbly.com",
+    "EditedName" : "Contact Name Test Edited",
+    "EditedPhone" : "1111111111",
+    "EditedEmail" : "contactemailedited@nbly.com"
+}

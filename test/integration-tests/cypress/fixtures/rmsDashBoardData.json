@@ -1,0 +1,15 @@
+{
+    "pageTitle" : "RMS Dashboard",
+    "concept" : "Aire",
+    "date" : "09/10/2020",
+    "count" : "226",
+    "periods3" : "3",
+    "periods4" : "4",
+    "licenseNumber" : "00301144108",
+    "franchiseeName" : "Rogers, Kelvin W.; Rogers, Angela: Franchisee, Lake Worth, TX - 00301144108",
+    "DBA" : "Aire Serv Of Fort Worth",
+    "period" : "0",
+    "variance" : "0 %",
+    "conceptErrorMsg" : "Please select a concept",
+    "PeriodErrorMsg" : "Please enter number of periods ranging from"
+}

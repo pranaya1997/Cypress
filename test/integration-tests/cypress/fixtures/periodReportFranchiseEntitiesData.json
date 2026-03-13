@@ -1,0 +1,55 @@
+{
+    "contractConcept": "Dryer Vent Wizard",
+    "contractFranchisor": "Dryer Vent Wizard",
+    "franchises": [
+      {
+        "franchiseeId": "McCarthy, Michael and McCarthy, Matthew: Franchisee, Foxboro, MA - DVWMA007 - DVWMA007",
+        "royaltyContractId": "10062",
+        "WIBStart":"0","WIBEnd":"999","WIBStart1":"0","WIBEnd1":"500","scaleBegins":"0","scaleEnds":"50000","WIBStart2":"501","WIBEnd2":"999","scaleBegins2":"50001","scaleEnds2":"999999999",
+        "royaltyScaleBasedOn": "Current Reporting Period Gross Sales Amount",
+        "frequency": "Monthly",
+        "ratePlanItemType": "Period Scale",
+        "resRoyaltyFeeRate":".05","comRoyaltyFeeRate":".055","resAdFeeRate":".02","comAdFeeRate":".025","techFeeRate":"0.03","tafsFeeRate":"0.035","resRoyaltyFeeRate2":".07","comRoyaltyFeeRate2":".075","resAdFeeRate2":".03","comAdFeeRate2":".035","techFeeRate2":"0.04","tafsFeeRate2":"0.045",
+        "serviceCategory":"DVW Sales","serviceCategoryType":"Standard Service Category",
+        "feeType1":"Ad / MAP Fee","minFeeFrequency1":"Monthly","minScaleBasedOn1":"Royalty Fee Amount","minWIBStart1":"0","minWIBEnd1":"999","minFee1":200,"grossSalesAmt1":"0",
+        "feeType2":"Royalty / License Fee","minFeeFrequency2":"Monthly","minScaleBasedOn2":"Royalty Fee Amount","minWIBStart2":"0","minWIBEnd2":"999","minFee2":250,"grossSalesAmt2":"0",
+        "feeType3":"Technology Fee","minFeeFrequency3":"Monthly","minScaleBasedOn3":"Royalty Fee Amount","minWIBStart3":"0","minWIBEnd3":"999","minFee3":300,"grossSalesAmt3":"0"
+
+      },
+      {
+        "franchiseeId": "McCarthy, Michael and McCarthy, Matthew: Franchisee, Foxboro, MA - DVWMA008 - DVWMA008",
+        "royaltyContractId": "11696",
+        "WIBStart":"0","WIBEnd":"999","WIBStart1":"0","WIBEnd1":"500","scaleBegins":"0","scaleEnds":"50000","WIBStart2":"501","WIBEnd2":"999","scaleBegins2":"50001","scaleEnds2":"999999999",
+        "royaltyScaleBasedOn": "Current Reporting Period Gross Sales Amount",
+        "frequency": "Monthly",
+        "ratePlanItemType": "Period Scale",
+        "resRoyaltyFeeRate":".07","comRoyaltyFeeRate":".075","resAdFeeRate":".01","comAdFeeRate":".015","techFeeRate":"0.02","tafsFeeRate":"0.025","resRoyaltyFeeRate2":".08","comRoyaltyFeeRate2":".085","resAdFeeRate2":".03","comAdFeeRate2":".035","techFeeRate2":"0.0175","tafsFeeRate2":"0.0325",
+        "serviceCategory":"DVW Sales","serviceCategoryType":"Standard Service Category",
+        "feeType1":"Ad / MAP Fee","minFeeFrequency1":"Monthly","minScaleBasedOn1":"Royalty Fee Amount","minWIBStart1":"0","minWIBEnd1":"999","minFee1":150,"grossSalesAmt1":"0",
+        "feeType2":"Royalty / License Fee","minFeeFrequency2":"Monthly","minScaleBasedOn2":"Royalty Fee Amount","minWIBStart2":"0","minWIBEnd2":"999","minFee2":125,"grossSalesAmt2":"0",
+        "feeType3":"Technology Fee","minFeeFrequency3":"Monthly","minScaleBasedOn3":"Royalty Fee Amount","minWIBStart3":"0","minWIBEnd3":"999","minFee3":100,"grossSalesAmt3":"0"
+      }
+    ],
+    "entityName_old": "302 Quist LLC",
+    "entityName": "A Safe Dryer Vent",
+    "applicationType": "RMS",
+    "relationshipType":"Combine Royalty Period Reports",
+    "licenseNo1":"DVWMA007",
+    "licenseNo2":"DVWMA008",
+    "franchisee1":"McCarthy, Michael and McCarthy, Matthew: Franchisee, Foxboro, MA - DVWMA007 - DVWMA007",
+    "franchisee2":"McCarthy, Michael and McCarthy, Matthew: Franchisee, Foxboro, MA - DVWMA008 - DVWMA008",
+    "searchStatusDesc": "Fee Calculation Complete",
+    "filterColumnName": "Status Desc",
+    "filterOperator": "Is equal to",
+    "grossRes1":1000,
+    "grossRes2":500,
+    "grossCom1":2000,
+    "grossCom2":700,
+    "periodEndYear":"2025",
+    "errorMessage":"Error in Fee Calculation",
+    "effectiveDate":"6/4/2020",
+    "expirationDate":"6/4/2040",
+    "entityRelationshipTypeInPeriodReport":"CombineRoyaltyPeriodReports"
+  
+  }
+  

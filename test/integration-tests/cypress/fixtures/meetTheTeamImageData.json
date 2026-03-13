@@ -1,0 +1,14 @@
+{
+
+    "image1": "PhotoJPEG.jpeg",
+    "image2": "PhotoJPG.jpg",
+    "image3": "webpimage.webp" ,
+    "teamPhotoName": "Test Photo Name" ,
+    "teamPhotoDescription": "Test Photo Description" ,
+    "staffPhotoName": "Test Staff Photo Name" ,
+    "staffPhotoDescription": "Test Staff Photo Description" ,
+    "staffPhotoTitle": "Test Staff Photo Title"  ,
+    "WebLocations":["Dryer Vent Wizard of Central Texas"],
+    "WebLocations2":["Mr. Handyman of Central Macomb"] ,
+    "PhotoType":["Team","Staff","Owner","Service Professional"]
+}

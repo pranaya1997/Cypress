@@ -1,0 +1,47 @@
+{
+  "name": "production-smoke-tests",
+  "version": "1.0.0",
+  "description": "Production Smoke Tests",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cypress run",
+    "headTest": "npm run test --headed",
+    "chromeTest": "npm run test --browser chrome",
+    "CES_Smoke": "npx cypress-tags run --browser chrome --headless --config-file  cypress.config.js -e TAGS=\"@CES_Smoke\" || true",
+    "report": "node report.js"
+  },
+  "cypress-cucumber-preprocessor": {
+    "nonGlobalStepDefinitions": true,
+    "filterSpecs": true,
+    "omitFiltered": true,
+    "cucumberJson": {
+      "generate": true,
+      "outputFolder": "cypress/cucumberReports",
+      "filePrefix": "",
+      "fileSuffix": ".cucumber"
+    }
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^8.0.1",
+    "browserstack-cypress-cli": "^1.0.1",
+    "cypress": "^13.6.6",
+    "cypress-cucumber-preprocessor": "^4.1.2",
+    "cypress-downloadfile": "^1.2.3",
+    "cypress-file-upload": "^5.0.8",
+    "cypress-multi-reporters": "^2.0.5",
+    "cypress-wait-until": "^1.7.1",
+    "cypress-xpath": "^1.6.2",
+    "dayjs": "^1.11.2",
+    "jsonwebtoken": "^9.0.0"
+  },
+  "dependencies": {
+    "@azure/msal-browser": "^2.13.1",
+    "cucumber-html-reporter": "^5.2.0",
+    "cypress-parallel": "^0.15.0",
+    "cypress-real-events": "^1.7.1",
+    "dayjs": "^1.11.2",
+    "faker": "^5.5.3",
+    "fs-extra": "^9.1.0",
+    "xpath": "0.0.32"
+  }
+}

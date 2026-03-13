@@ -1,0 +1,10 @@
+{
+    "pageTitle":"Managed Users",
+    "subTitle":"Users you manage",
+    "infoLinkText":"Users on the system that you manage.",
+    "AdminSectionTabsName": [
+        "Admin Controls",
+        "Broadly Config",
+        "Vendor Config"
+    ]
+}

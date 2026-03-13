@@ -1,0 +1,9 @@
+{
+    "loginTitle": "Neighborly Login",
+    "invalidUsername": "abc",
+    "invalidPassword": "abc",
+    "invalidErrorMsg": "Username and/or password are incorrect.  If you have forgotten your password, the \"Forgot Password\" link can be used to restore access.",
+    "forgotPasswordTitle": "Neighborly Password Reset",
+    "confirmationMsg": "An email has been sent to this account. Please click the confirmation link within it to proceed.",
+    "alertBoxMsg": "Error: You've already tried to reset your password very recently. Please wait at least 10 minutes and try again"
+}

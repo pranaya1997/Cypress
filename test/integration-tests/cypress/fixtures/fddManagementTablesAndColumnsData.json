@@ -1,0 +1,38 @@
+{
+    "concept":"Aire Serv",
+    "franchisor":"Aire Serv",
+    "year":"2018",
+
+    "planType":"Standard FDD",
+    "ratePlan":"Id:48 - 10/23/2018",
+    "ratePlanItemType":"Annual Scale",
+    "start":12,
+    "end":200,
+    "capita":5,
+    "begins":12,
+    "ends":200,
+    "resRoyaltyFeeRate":0.06,
+    "resRoyaltyFixedAmount":100,
+    "comRoyaltyFeeRate":0.02,
+    "comRoyaltyFixedAmount":500,
+    "resAdFeeRate":0.06,
+    "resAdFixedAmount":100,
+    "comAdFeeRate":0.02,
+    "comAdFixedAmount":500,
+    "TAFSFeeRate":0,
+    "TAFSFixedAmount":0,
+    "TechFeeRate":0,
+    "TechFixedAmount":0,
+
+    "minStart":"4",
+    "minEnd":400,
+    "minRoyaltyFee":0,
+    "minAddFee":500,
+    "grossSalesMin":100,
+    "minFeeFrequency":"Monthly",
+    "minScaleBasedOn":"Royalty Fee Amount",
+
+    "resRoyaltyFixedAmountTxt":"Royalty Fee Fixed Rate Amount",
+    "comRoyaltyFeeRateTxt":"Com Royalty Fee Rate",
+    "feeRateTxt":"Fee Rate"
+}

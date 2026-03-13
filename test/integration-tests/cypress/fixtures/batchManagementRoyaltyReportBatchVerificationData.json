@@ -1,0 +1,8 @@
+{
+    "franchisor":"Aire Serv",
+    "franchiseCode":"00301144108",
+    "peariodEndYear": 2020,
+    "residentialSales":50,
+    "commercialSales":25,
+    "errorMessage":"Error in Fee Calculation"
+}

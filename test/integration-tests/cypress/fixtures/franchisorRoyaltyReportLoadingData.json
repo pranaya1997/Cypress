@@ -1,0 +1,18 @@
+{
+    "concept":"Window Genie",
+    "franchisor":"Window Genie",
+
+    "frequency":["Monthly","Weekly","Annual","Twice Monthly"],
+
+    "validDay":"Sunday",
+    "duplicateDay":"Monday",
+    "greaterYearDay":"Sunday",
+    "historicalYearDay":"Sunday",
+
+    "duplicateYear":[2018,2019,2019,2019],
+    "historicalYear":[2017,2018,2018,2015],
+
+    "errorMsg":["Frequency for the year already exists","Year should not be greater than next year"],
+
+    "alertMsg":"Are you sure you want to add historical year?"
+}

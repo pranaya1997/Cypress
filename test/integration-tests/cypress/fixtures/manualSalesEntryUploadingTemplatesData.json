@@ -1,0 +1,12 @@
+{
+    "salesTemplateOption":"Sales Template",
+    "periodTemplateOption":"Period Report Template",
+
+    "scenario1":{"franchisor":"Aire Serv","templateFile":"Sales_Template_Sample.xlsx"},
+    "scenario2":{"franchisor":"Aire Serv","templateFile":"Period_Report_Template.xlsx"},
+    "scenario3":{"franchisor":"Window Genie","templateFile":"windowGenieSales.xlsx"},
+    "scenario4":{"franchisor":"Aire Serv","templateFile":"Period_Report_Template_correct.xlsx"},
+
+    "uploadErrorMsg":"Error encountered in report data. Refer below grid for details.",
+    "uploadSuccessfullMsg": "Report uploaded sucessfully"
+}

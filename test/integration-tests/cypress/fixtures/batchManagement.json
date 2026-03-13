@@ -1,0 +1,19 @@
+{
+    "batchID":247663,
+    "batchID_ZeroFee":54192,
+    "batchID_NonZeroFee" :248184,
+    "draftDate": "05/16/2025",
+    "Status":"Posted",
+    "DVWCanadaBatchId":246722,
+    "DVWCanadaBatchId1":231550,
+    "DVWUSABatchId":247324,
+    "FSPUSABatchId":246604,
+    "MLYUSBatchId":247049,
+    "GPSourceBatchId":230868,
+    "D365SourceBatchId":232179,
+    "errorMessage":"Error in Fee Calculation",
+    "concept":"Mr Rooter",
+    "franchisor":"Mr Rooter",
+    "franchiseCode":"00201105246","peariodEndYear":"2024","grossRes":1000,"grossCom":1100
+    
+}
